@@ -1,5 +1,5 @@
 [project]
-name = "opp-detector"
+name = "shoulder_guard"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -15,8 +15,8 @@ dependencies = [
 ]
 
 [project.scripts]
-opp-detector = "opp_detector.cli:main"
-app = "opp_detector.app:main"
+opp-detector = "shoulder_guard.cli:main"
+app = "shoulder_guard.app:main"
 
 [build-system]
 requires = ["uv_build>=0.13.1,<0.14.0"]

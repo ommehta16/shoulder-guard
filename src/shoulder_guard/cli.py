@@ -1,8 +1,8 @@
-from opp_detector.detect import start_detector
+from shoulder_guard.detect import start_detector
 from multiprocessing import Process
 from multiprocessing.connection import Connection
 import time
-from opp_detector.evader import choose_evasion_method
+from shoulder_guard.evader import choose_evasion_method
 
 people = {
     "om":['test_pics/reference.JPG']

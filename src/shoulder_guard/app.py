@@ -18,9 +18,9 @@ from tkinter import filedialog, messagebox, simpledialog, ttk
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageTk
 
-from opp_detector.cli import is_edge
-from opp_detector.detect import start_detector
-from opp_detector.evader import choose_evasion_method
+from shoulder_guard.cli import is_edge
+from shoulder_guard.detect import start_detector
+from shoulder_guard.evader import choose_evasion_method
 
 DATA = Path(os.environ.get("OPP_DETECTOR_DATA") or "data").resolve()
 IMAGES = DATA / "images"
