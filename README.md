@@ -1,6 +1,20 @@
 # ShoulderGuard
 *A background app that keeps you safe from the opps*
 
+<table>
+<tr>
+
+<td><img src="public/od1-detect.jpeg" width="100%"></td>
+<td><img src="public/od2-privacy.png" width="100%"></td>
+</tr>
+
+<tr>
+<td><img src="public/od3-scroll.png" width="100%"></td>
+<td><img src="public/od4-live.png" width="100%"></td>
+</tr>
+
+</table>
+
 ## The Problem
 Just about anyone can come up behind me in a cafe and see everything I'm doing without me having a *clue*.
 
